@@ -1,16 +1,17 @@
 {
+ {
   "name": "Custom Zangetsu Repo",
   "description": "Custom Hanime source",
   "sources": [
     {
       "id": "hanime",
       "name": "Hanime",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "type": "anime",
       "lang": "en",
       "file": "providers/kartoons.js",
       "logo": "icons/hianime.png",
-      "nsfw": true
+      "nsfw": false
     }
   ]
 }
